@@ -10,7 +10,7 @@ New Era University
 2025-Present
 
 
-Certification:
+Certifications
 
 Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate
 
@@ -18,7 +18,7 @@ Oracle Cloud Data Management 2023 Certified Foundations Associate
 
 Oracle Cloud Infrastructure 2023 Certified Foundations Associate
 
-SQL and Relational Databases 101
+[SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/50b9c170a3fd4540a621da15d8edf456)
 
 Skill sets:
 
